@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#7e2d21"/>
+      <stop offset="0.42" stop-color="#2c171c"/>
+      <stop offset="0.8" stop-color="#0e0d15"/>
+      <stop offset="1" stop-color="#06080d"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff5d4"/><stop offset="0.36" stop-color="#f1c36b"/>
+      <stop offset="0.7" stop-color="#b77a39"/><stop offset="1" stop-color="#6a3d25"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8e2c1c"/><stop offset="0.55" stop-color="#33151a"/><stop offset="1" stop-color="#110e15"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="50%">
+      <stop stop-color="#ffae58" stop-opacity="0.4"/><stop offset="1" stop-color="#ff6b39" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="250" r="215" fill="url(#glow)" filter="url(#blur)"/>
+  <g fill="none" stroke="#f0c36b" opacity="0.2">
+    <circle cx="256" cy="256" r="218" stroke-width="2"/>
+    <circle cx="256" cy="256" r="204" stroke-width="1" stroke-dasharray="2 15"/>
+    <path d="M48 154V48h106M358 48h106v106M464 358v106H358M154 464H48V358" stroke-width="5" stroke-linecap="round"/>
+    <path d="M196 66 220 48l12 15M316 66 292 48l-12 15M446 196l18 24-15 12M446 316l18-24-15-12M316 446l-24 18-12-15M196 446l24 18 12-15M66 316l-18-24 15-12M66 196l-18 24 15 12" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#f0c36b" opacity="0.45">
+    <path d="m106 256 7-13 7 13-7 13Z"/><path d="m392 256 7-13 7 13-7 13Z"/>
+    <circle cx="256" cy="42" r="4"/><circle cx="256" cy="470" r="4"/>
+  </g>
+  <g transform="translate(256 252) scale(8) translate(-24 -24)">
+    <path d="M24 1.8 43 9.8v14.7c0 10.7-8 18.3-19 22.2C13 42.8 5 35.2 5 24.5V9.8L24 1.8Z" fill="url(#shield)" stroke="url(#gold)" stroke-width="1.4"/>
+    <path d="M24 6.5 38.6 12.7v11.5c0 7.9-5.9 13.7-14.6 17.1-8.7-3.4-14.6-9.2-14.6-17.1V12.7L24 6.5Z" fill="none" stroke="#f6d58f" stroke-opacity="0.32" stroke-width="0.55"/>
+    <path d="M24 9.2 27.4 20.5 38.8 24 27.4 27.4 24 38.8 20.6 27.4 9.2 24 20.6 20.6 24 9.2Z" fill="url(#gold)" filter="url(#soft)"/>
+    <path d="M24 14.8 26.4 21.8 33.2 24 26.4 26.4 24 33.2 21.6 26.4 14.8 24 21.6 21.8 24 14.8Z" fill="#1b0d0e"/>
+    <path d="M24 20.2 27.8 24 24 27.8 20.2 24 24 20.2Z" fill="#ffe8a8"/>
+    <circle cx="24" cy="24" r="1.8" fill="#fff8de"/>
+    <path d="M14.5 38.2c3.2-2.4 6.3-4 9.5-5.2 3.2 1.2 6.3 2.8 9.5 5.2" fill="none" stroke="#f4d392" stroke-opacity="0.62" stroke-width="0.85" stroke-linecap="round"/>
+    <path d="M24 5.5v4.2M24 40.2v3M15.2 31.5l3-1.5M32.8 31.5l-3-1.5" stroke="#ffe7ae" stroke-opacity="0.45" stroke-width="0.45" stroke-linecap="round"/>
+  </g>
+  <path d="M92 420c59 29 109 40 164 40s105-11 164-40" fill="none" stroke="#edbf6b" stroke-opacity="0.2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M172 460c28 12 56 18 84 18s56-6 84-18" fill="none" stroke="#edbf6b" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round"/>
+</svg>

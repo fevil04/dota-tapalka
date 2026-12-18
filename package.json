@@ -1,0 +1,14 @@
+{
+  "name": "dota-clicker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dota Clicker — мобильная браузерная idle-игра в тёмном фэнтези с офлайн-режимом и PWA.",
+  "scripts": {
+    "test": "node --test tests/core.test.mjs tests/art.test.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
